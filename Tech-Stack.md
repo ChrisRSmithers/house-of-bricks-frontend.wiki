@@ -9,7 +9,7 @@ Consider the budget of the project, we would like to use the free service as pos
 As we don't really want to bind with certain cloud provider like AWS or GCP, we would like to use containerise strategy so that we can shift our service to any cloud platform and able to run locally.
 
 ### Docker
-### Kubernetes### 
+### Kubernetes
 ### AWS ECS
 ### AWS EC2
 
