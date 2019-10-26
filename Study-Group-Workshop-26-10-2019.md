@@ -37,7 +37,7 @@ We figure out the priority as below.
 4. Council
 
 ## Discuss the tech stack
-We have discussed our tech stack, please [see the tech stack page.](chttps://github.com/ChrisRSmithers/housing-proof-of-concept/wiki/Tech-Stack)
+We have discussed our tech stack, please [see the tech stack page.](https://github.com/ChrisRSmithers/housing-proof-of-concept/wiki/Tech-Stack)
 ## Create Github
 We created a git repo called housing-proof-of-concept for now.
 
