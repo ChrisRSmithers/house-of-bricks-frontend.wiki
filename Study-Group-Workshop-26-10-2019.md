@@ -17,3 +17,6 @@ We were discussing what we want to learn and do in this study group. We have dec
 # Next workshop
 ## Create SPA using React.js
 ## Create CI/CD pipeline
+
+# Participant 
+Chris, David, Audrey, Wendy
