@@ -54,4 +54,4 @@ In order to set up the develop environment and CI/CD pipeline, we decided to hav
 We want to able to push the code to github then build automatically. We will use code build to pull the github repo then build and deploy with the code pipeline using ECS and EC2.
 
 # Participant 
-Chris, David, Audrey, Wendy
+Chris, David, Audrey, Wendy, Ken
