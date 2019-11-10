@@ -5,7 +5,7 @@ we are going to use React.js for our website. As this is a learning project, the
 
 Something cool in React/frontend. 
 
-# Infrasturcure
+# Infrastructure
 ## Cloud Provider
 Consider the budget of the project, we would like to use the free service as possible. After some research, we think AWS free tier is the best choice for us as we are able to build our service for free for 12 months.
 
