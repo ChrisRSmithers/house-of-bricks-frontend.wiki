@@ -21,6 +21,10 @@ As we don't really want to bind with certain cloud provider like AWS or GCP, we 
 ### AWS Code Build
 ### AWS Code pipeline
 
+
+## Data Analysis/Visualisation 
+### R
+
 # Language 
 As this is a learning project, we would like to choose a language to learn. The decision making is between Python and Golang, consider some people in the team already have python experiences and Golang would be more and more popular in the future, we decide to use Golang for our backend services.
 
