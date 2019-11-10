@@ -3,7 +3,7 @@ BDD/TDD for everything.
 # Website
 we are going to use React.js for our website. As this is a learning project, the majority of the team either have some experiences or none experiences with React, we would like to learn and build up our React experience and skill.
 
-Eg. 
+Something cool in React/frontend. 
 
 # Infrasturcure
 ## Cloud Provider
